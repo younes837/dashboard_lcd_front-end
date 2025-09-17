@@ -80,7 +80,7 @@ export default function CaChart() {
               content={<ChartTooltipContent indicator="dashed" />}
             />
             <Bar
-              dataKey="nbr_reservation"
+              dataKey="reservation"
               fill="#4ade80"
               radius={4}
               width={50}
